@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 4015
+    "flights": 4254
   },
   {
-    "airport": "EHAM",
-    "flights": 25
+    "airport": "YSSY",
+    "flights": 22
   },
   {
-    "airport": "KSFO",
-    "flights": 25
+    "airport": "RJTT",
+    "flights": 21
   },
   {
     "airport": "EGLL",
     "flights": 20
   },
   {
-    "airport": "UUEE",
-    "flights": 19
-  },
-  {
     "airport": "LSZH",
-    "flights": 18
-  },
-  {
-    "airport": "EIDW",
     "flights": 17
   },
   {
-    "airport": "LEBL",
-    "flights": 15
-  },
-  {
-    "airport": "EKCH",
-    "flights": 15
+    "airport": "LFPO",
+    "flights": 16
   },
   {
     "airport": "KLAS",
+    "flights": 16
+  },
+  {
+    "airport": "CYYZ",
+    "flights": 16
+  },
+  {
+    "airport": "KSFO",
     "flights": 15
   },
   {
-    "airport": "EGKK",
+    "airport": "UUEE",
     "flights": 15
   },
   {
-    "airport": "VIDP",
+    "airport": "KDEN",
     "flights": 14
-  },
-  {
-    "airport": "LFPO",
-    "flights": 14
-  },
-  {
-    "airport": "WSSS",
-    "flights": 14
-  },
-  {
-    "airport": "YMML",
-    "flights": 14
-  },
-  {
-    "airport": "RJTT",
-    "flights": 12
-  },
-  {
-    "airport": "LOWW",
-    "flights": 11
-  },
-  {
-    "airport": "EDDF",
-    "flights": 11
-  },
-  {
-    "airport": "ZBTJ",
-    "flights": 10
-  },
-  {
-    "airport": "VTBS",
-    "flights": 10
-  },
-  {
-    "airport": "VGHS",
-    "flights": 10
-  },
-  {
-    "airport": "VHHH",
-    "flights": 10
-  },
-  {
-    "airport": "YSSY",
-    "flights": 10
-  },
-  {
-    "airport": "RCTP",
-    "flights": 10
   },
   {
     "airport": "LGAV",
-    "flights": 9
+    "flights": 13
+  },
+  {
+    "airport": "KPHX",
+    "flights": 13
+  },
+  {
+    "airport": "RJAA",
+    "flights": 13
+  },
+  {
+    "airport": "EHAM",
+    "flights": 13
+  },
+  {
+    "airport": "KSLC",
+    "flights": 13
+  },
+  {
+    "airport": "YMML",
+    "flights": 13
+  },
+  {
+    "airport": "KSEA",
+    "flights": 12
+  },
+  {
+    "airport": "YPPH",
+    "flights": 12
+  },
+  {
+    "airport": "KMSP",
+    "flights": 12
+  },
+  {
+    "airport": "VIDP",
+    "flights": 11
+  },
+  {
+    "airport": "WIII",
+    "flights": 11
+  },
+  {
+    "airport": "WSSS",
+    "flights": 11
+  },
+  {
+    "airport": "VHHH",
+    "flights": 11
+  },
+  {
+    "airport": "EIDW",
+    "flights": 11
   }
 ]

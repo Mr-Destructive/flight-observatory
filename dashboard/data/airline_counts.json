@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 883
+    "flights": 902
   },
   {
     "airline": "Ryanair",
-    "flights": 362
-  },
-  {
-    "airline": "Turkish Airlines",
-    "flights": 170
-  },
-  {
-    "airline": "United Airlines",
-    "flights": 116
+    "flights": 331
   },
   {
     "airline": "Southwest Airlines",
-    "flights": 109
+    "flights": 242
   },
   {
     "airline": "American Airlines",
-    "flights": 107
+    "flights": 167
+  },
+  {
+    "airline": "Delta Air Lines",
+    "flights": 162
+  },
+  {
+    "airline": "Turkish Airlines",
+    "flights": 162
+  },
+  {
+    "airline": "United Airlines",
+    "flights": 131
   },
   {
     "airline": "IndiGo Airlines",
     "flights": 102
   },
   {
-    "airline": "Delta Air Lines",
+    "airline": "Lufthansa",
     "flights": 91
   },
   {
-    "airline": "Lufthansa",
-    "flights": 79
+    "airline": "Alaska Airlines",
+    "flights": 82
   },
   {
-    "airline": "British Airways",
-    "flights": 76
-  },
-  {
-    "airline": "easyJet",
-    "flights": 76
-  },
-  {
-    "airline": "Vueling Airlines",
-    "flights": 70
+    "airline": "Air France",
+    "flights": 69
   },
   {
     "airline": "Japan Airlines Domestic",
-    "flights": 66
-  },
-  {
-    "airline": "All Nippon Airways",
-    "flights": 65
-  },
-  {
-    "airline": "Alaska Airlines",
-    "flights": 64
+    "flights": 67
   },
   {
     "airline": "Wizz Air",
     "flights": 64
   },
   {
-    "airline": "KLM Royal Dutch Airlines",
-    "flights": 59
-  },
-  {
-    "airline": "Air France",
-    "flights": 58
+    "airline": "All Nippon Airways",
+    "flights": 62
   },
   {
     "airline": "China Southern Airlines",
-    "flights": 52
+    "flights": 61
   },
   {
-    "airline": "Emirates",
-    "flights": 50
+    "airline": "British Airways",
+    "flights": 61
   },
   {
-    "airline": "Scandinavian Airlines System",
-    "flights": 46
-  },
-  {
-    "airline": "Swissair",
-    "flights": 44
+    "airline": "KLM Royal Dutch Airlines",
+    "flights": 61
   },
   {
     "airline": "Qatar Airways",
-    "flights": 43
+    "flights": 56
   },
   {
-    "airline": "Korean Air",
-    "flights": 43
+    "airline": "Vueling Airlines",
+    "flights": 54
   },
   {
-    "airline": "Pegasus Airlines",
-    "flights": 42
+    "airline": "Qantas",
+    "flights": 53
+  },
+  {
+    "airline": "Emirates",
+    "flights": 52
+  },
+  {
+    "airline": "Virgin Australia",
+    "flights": 51
+  },
+  {
+    "airline": "Frontier Airlines",
+    "flights": 48
+  },
+  {
+    "airline": "Singapore Airlines",
+    "flights": 48
+  },
+  {
+    "airline": "SkyWest",
+    "flights": 47
   }
 ]
