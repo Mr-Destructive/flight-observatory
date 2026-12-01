@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 4408
+    "flights": 8774
   },
   {
-    "airport": "KSFO",
-    "flights": 26
+    "airport": "KATL",
+    "flights": 42
   },
   {
-    "airport": "EGKK",
-    "flights": 19
+    "airport": "KMSP",
+    "flights": 38
+  },
+  {
+    "airport": "KDEN",
+    "flights": 37
+  },
+  {
+    "airport": "KORD",
+    "flights": 36
+  },
+  {
+    "airport": "KDFW",
+    "flights": 35
   },
   {
     "airport": "EGLL",
-    "flights": 19
+    "flights": 31
+  },
+  {
+    "airport": "SKBO",
+    "flights": 26
+  },
+  {
+    "airport": "CYYZ",
+    "flights": 24
   },
   {
     "airport": "LSZH",
-    "flights": 18
+    "flights": 23
   },
   {
-    "airport": "YSSY",
-    "flights": 18
+    "airport": "KSFO",
+    "flights": 22
+  },
+  {
+    "airport": "KSLC",
+    "flights": 21
+  },
+  {
+    "airport": "CYYC",
+    "flights": 21
+  },
+  {
+    "airport": "KAUS",
+    "flights": 17
   },
   {
     "airport": "KLAS",
-    "flights": 17
-  },
-  {
-    "airport": "YPPH",
-    "flights": 17
-  },
-  {
-    "airport": "EIDW",
-    "flights": 17
-  },
-  {
-    "airport": "LOWW",
     "flights": 16
   },
   {
-    "airport": "EDDF",
-    "flights": 16
-  },
-  {
-    "airport": "LFPO",
+    "airport": "KMCO",
     "flights": 15
   },
   {
-    "airport": "EKCH",
+    "airport": "KSEA",
     "flights": 15
   },
   {
-    "airport": "WSSS",
+    "airport": "CYVR",
     "flights": 14
   },
   {
-    "airport": "RJTT",
+    "airport": "KEWR",
     "flights": 14
   },
   {
-    "airport": "VHHH",
+    "airport": "KAUO",
     "flights": 14
+  },
+  {
+    "airport": "KDCA",
+    "flights": 13
   },
   {
     "airport": "KPHX",
     "flights": 13
   },
   {
-    "airport": "EHAM",
-    "flights": 13
-  },
-  {
-    "airport": "RCTP",
-    "flights": 13
-  },
-  {
-    "airport": "LFPG",
+    "airport": "EKCH",
     "flights": 12
   },
   {
-    "airport": "KDEN",
+    "airport": "WSSS",
     "flights": 12
   },
   {
-    "airport": "CYYC",
-    "flights": 12
-  },
-  {
-    "airport": "YMML",
-    "flights": 12
-  },
-  {
-    "airport": "KSEA",
-    "flights": 12
-  },
-  {
-    "airport": "EBBR",
+    "airport": "VHHH",
     "flights": 12
   }
 ]
