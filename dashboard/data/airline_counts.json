@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 4705
-  },
-  {
-    "airline": "Southwest Airlines",
-    "flights": 459
+    "flights": 2291
   },
   {
     "airline": "American Airlines",
-    "flights": 452
-  },
-  {
-    "airline": "Delta Air Lines",
-    "flights": 449
+    "flights": 498
   },
   {
     "airline": "United Airlines",
-    "flights": 427
+    "flights": 497
+  },
+  {
+    "airline": "Southwest Airlines",
+    "flights": 491
+  },
+  {
+    "airline": "Delta Air Lines",
+    "flights": 480
   },
   {
     "airline": "SkyWest",
-    "flights": 241
-  },
-  {
-    "airline": "NetJets",
-    "flights": 168
-  },
-  {
-    "airline": "Alaska Airlines",
-    "flights": 141
+    "flights": 209
   },
   {
     "airline": "JetBlue Airways",
-    "flights": 129
+    "flights": 150
   },
   {
-    "airline": "Ryanair",
+    "airline": "Alaska Airlines",
+    "flights": 143
+  },
+  {
+    "airline": "NetJets",
     "flights": 121
   },
   {
     "airline": "Republic Airlines",
-    "flights": 116
-  },
-  {
-    "airline": "Turkish Airlines",
-    "flights": 98
-  },
-  {
-    "airline": "Bombardier Business Jet Solutions",
-    "flights": 92
+    "flights": 105
   },
   {
     "airline": "Envoy Air",
-    "flights": 84
-  },
-  {
-    "airline": "United Parcel Service",
-    "flights": 79
-  },
-  {
-    "airline": "Air Canada",
-    "flights": 76
-  },
-  {
-    "airline": "British Airways",
-    "flights": 71
-  },
-  {
-    "airline": "easyJet",
-    "flights": 70
-  },
-  {
-    "airline": "Air France",
-    "flights": 69
-  },
-  {
-    "airline": "Lufthansa",
-    "flights": 68
-  },
-  {
-    "airline": "PSA Airlines",
-    "flights": 61
+    "flights": 92
   },
   {
     "airline": "Frontier Airlines",
-    "flights": 60
+    "flights": 85
+  },
+  {
+    "airline": "Air Canada",
+    "flights": 81
+  },
+  {
+    "airline": "Turkish Airlines",
+    "flights": 79
+  },
+  {
+    "airline": "All Nippon Airways",
+    "flights": 69
+  },
+  {
+    "airline": "United Parcel Service",
+    "flights": 65
+  },
+  {
+    "airline": "Bombardier Business Jet Solutions",
+    "flights": 64
   },
   {
     "airline": "Emirates",
-    "flights": 58
+    "flights": 61
   },
   {
-    "airline": "KLM Royal Dutch Airlines",
+    "airline": "PSA Airlines",
+    "flights": 59
+  },
+  {
+    "airline": "Qatar Airways",
     "flights": 57
   },
   {
-    "airline": "Singapore Airlines",
-    "flights": 55
+    "airline": "Federal Express",
+    "flights": 56
+  },
+  {
+    "airline": "WestJet",
+    "flights": 56
+  },
+  {
+    "airline": "Allegiant Air",
+    "flights": 54
+  },
+  {
+    "airline": "China Southern Airlines",
+    "flights": 52
+  },
+  {
+    "airline": "Virgin Australia",
+    "flights": 50
   }
 ]

@@ -1,42 +1,54 @@
 [
   {
     "airport": "unknown",
-    "flights": 9450
-  },
-  {
-    "airport": "KDEN",
-    "flights": 37
-  },
-  {
-    "airport": "KATL",
-    "flights": 33
+    "flights": 6886
   },
   {
     "airport": "KDFW",
-    "flights": 32
+    "flights": 49
+  },
+  {
+    "airport": "KDEN",
+    "flights": 46
   },
   {
     "airport": "KORD",
-    "flights": 31
+    "flights": 41
   },
   {
-    "airport": "CYYZ",
-    "flights": 30
+    "airport": "KATL",
+    "flights": 34
   },
   {
-    "airport": "KIAD",
-    "flights": 28
-  },
-  {
-    "airport": "YSSY",
+    "airport": "KAUS",
     "flights": 27
   },
   {
-    "airport": "EGLL",
+    "airport": "KMSP",
+    "flights": 26
+  },
+  {
+    "airport": "KMCO",
     "flights": 25
   },
   {
-    "airport": "KMSP",
+    "airport": "KLAS",
+    "flights": 25
+  },
+  {
+    "airport": "CYYZ",
+    "flights": 24
+  },
+  {
+    "airport": "RJTT",
+    "flights": 22
+  },
+  {
+    "airport": "YSSY",
+    "flights": 22
+  },
+  {
+    "airport": "KPHX",
     "flights": 21
   },
   {
@@ -44,59 +56,47 @@
     "flights": 20
   },
   {
-    "airport": "KLAS",
-    "flights": 18
-  },
-  {
-    "airport": "YPPH",
-    "flights": 18
-  },
-  {
-    "airport": "CYYC",
-    "flights": 17
-  },
-  {
-    "airport": "KAUS",
-    "flights": 17
-  },
-  {
-    "airport": "YMML",
-    "flights": 17
+    "airport": "KBOS",
+    "flights": 20
   },
   {
     "airport": "KSFO",
-    "flights": 16
-  },
-  {
-    "airport": "KPHX",
-    "flights": 16
-  },
-  {
-    "airport": "KSAN",
-    "flights": 15
+    "flights": 18
   },
   {
     "airport": "KSEA",
+    "flights": 18
+  },
+  {
+    "airport": "RCTP",
+    "flights": 16
+  },
+  {
+    "airport": "CYYC",
+    "flights": 15
+  },
+  {
+    "airport": "KBNA",
+    "flights": 15
+  },
+  {
+    "airport": "VHHH",
     "flights": 14
   },
   {
-    "airport": "CYVR",
+    "airport": "YPPH",
     "flights": 14
   },
   {
-    "airport": "KBOS",
-    "flights": 14
-  },
-  {
-    "airport": "KMCO",
+    "airport": "KSLC",
     "flights": 13
   },
   {
-    "airport": "LOWW",
-    "flights": 12
+    "airport": "YMML",
+    "flights": 13
   },
   {
-    "airport": "YBBN",
+    "airport": "KTEB",
     "flights": 12
   }
 ]
