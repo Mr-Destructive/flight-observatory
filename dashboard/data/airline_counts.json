@@ -1,70 +1,58 @@
 [
   {
     "airline": "unknown",
-    "flights": 935
+    "flights": 861
   },
   {
     "airline": "Ryanair",
-    "flights": 352
+    "flights": 344
   },
   {
     "airline": "Turkish Airlines",
-    "flights": 163
-  },
-  {
-    "airline": "Delta Air Lines",
-    "flights": 151
+    "flights": 158
   },
   {
     "airline": "American Airlines",
-    "flights": 117
+    "flights": 106
   },
   {
-    "airline": "IndiGo Airlines",
+    "airline": "Delta Air Lines",
     "flights": 102
   },
   {
     "airline": "Lufthansa",
-    "flights": 98
+    "flights": 87
+  },
+  {
+    "airline": "IndiGo Airlines",
+    "flights": 86
   },
   {
     "airline": "United Airlines",
-    "flights": 89
-  },
-  {
-    "airline": "easyJet",
-    "flights": 73
-  },
-  {
-    "airline": "Wizz Air",
-    "flights": 69
-  },
-  {
-    "airline": "Vueling Airlines",
-    "flights": 65
-  },
-  {
-    "airline": "KLM Royal Dutch Airlines",
-    "flights": 63
+    "flights": 81
   },
   {
     "airline": "Air France",
-    "flights": 63
-  },
-  {
-    "airline": "Emirates",
-    "flights": 63
-  },
-  {
-    "airline": "Qatar Airways",
-    "flights": 62
-  },
-  {
-    "airline": "Japan Airlines Domestic",
-    "flights": 59
+    "flights": 74
   },
   {
     "airline": "British Airways",
+    "flights": 70
+  },
+  {
+    "airline": "Wizz Air",
+    "flights": 67
+  },
+  {
+    "airline": "China Southern Airlines",
+    "flights": 61
+  },
+  {
+    "airline": "KLM Royal Dutch Airlines",
+    "flights": 61
+  },
+  {
+    "airline": "Emirates",
     "flights": 58
   },
   {
@@ -72,31 +60,43 @@
     "flights": 57
   },
   {
-    "airline": "Pegasus Airlines",
+    "airline": "Virgin Australia",
+    "flights": 54
+  },
+  {
+    "airline": "Vueling Airlines",
+    "flights": 53
+  },
+  {
+    "airline": "Japan Airlines Domestic",
     "flights": 51
   },
   {
-    "airline": "Alaska Airlines",
+    "airline": "China Eastern Airlines",
+    "flights": 51
+  },
+  {
+    "airline": "Qantas",
     "flights": 50
   },
   {
-    "airline": "China Southern Airlines",
+    "airline": "easyJet",
     "flights": 47
-  },
-  {
-    "airline": "Swissair",
-    "flights": 47
-  },
-  {
-    "airline": "Eurowings",
-    "flights": 42
-  },
-  {
-    "airline": "Singapore Airlines",
-    "flights": 41
   },
   {
     "airline": "Korean Air",
-    "flights": 40
+    "flights": 46
+  },
+  {
+    "airline": "Alaska Airlines",
+    "flights": 45
+  },
+  {
+    "airline": "Singapore Airlines",
+    "flights": 45
+  },
+  {
+    "airline": "Cathay Pacific",
+    "flights": 44
   }
 ]
