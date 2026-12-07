@@ -1,42 +1,42 @@
 [
   {
     "airline": "unknown",
-    "flights": 861
+    "flights": 1006
   },
   {
     "airline": "Ryanair",
-    "flights": 344
-  },
-  {
-    "airline": "Turkish Airlines",
-    "flights": 158
-  },
-  {
-    "airline": "American Airlines",
-    "flights": 106
+    "flights": 378
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 102
+    "flights": 173
   },
   {
-    "airline": "Lufthansa",
-    "flights": 87
+    "airline": "American Airlines",
+    "flights": 136
   },
   {
-    "airline": "IndiGo Airlines",
-    "flights": 86
+    "airline": "Southwest Airlines",
+    "flights": 124
+  },
+  {
+    "airline": "Turkish Airlines",
+    "flights": 119
   },
   {
     "airline": "United Airlines",
-    "flights": 81
+    "flights": 110
   },
   {
-    "airline": "Air France",
-    "flights": 74
+    "airline": "easyJet",
+    "flights": 99
   },
   {
-    "airline": "British Airways",
-    "flights": 70
+    "airline": "IndiGo Airlines",
+    "flights": 93
+  },
+  {
+    "airline": "Lufthansa",
+    "flights": 92
   }
 ]

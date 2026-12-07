@@ -1,102 +1,102 @@
 [
   {
     "country": "United States",
-    "flights": 792
+    "flights": 1038
   },
   {
     "country": "China",
-    "flights": 410
-  },
-  {
-    "country": "Australia",
-    "flights": 295
-  },
-  {
-    "country": "Ireland",
-    "flights": 241
-  },
-  {
-    "country": "Turkey",
-    "flights": 234
+    "flights": 368
   },
   {
     "country": "United Kingdom",
-    "flights": 210
+    "flights": 333
+  },
+  {
+    "country": "Australia",
+    "flights": 302
+  },
+  {
+    "country": "Ireland",
+    "flights": 278
   },
   {
     "country": "Malta",
-    "flights": 195
+    "flights": 209
   },
   {
-    "country": "Japan",
-    "flights": 179
-  },
-  {
-    "country": "India",
-    "flights": 175
+    "country": "Turkey",
+    "flights": 207
   },
   {
     "country": "Germany",
-    "flights": 174
+    "flights": 199
+  },
+  {
+    "country": "Japan",
+    "flights": 186
+  },
+  {
+    "country": "India",
+    "flights": 177
   },
   {
     "country": "France",
-    "flights": 151
+    "flights": 163
   },
   {
     "country": "Spain",
-    "flights": 143
+    "flights": 154
   },
   {
     "country": "Republic of Korea",
-    "flights": 128
-  },
-  {
-    "country": "Canada",
-    "flights": 123
-  },
-  {
-    "country": "United Arab Emirates",
-    "flights": 122
+    "flights": 127
   },
   {
     "country": "Austria",
-    "flights": 108
+    "flights": 125
   },
   {
-    "country": "Kingdom of the Netherlands",
-    "flights": 98
-  },
-  {
-    "country": "Taiwan",
-    "flights": 86
-  },
-  {
-    "country": "Switzerland",
-    "flights": 78
+    "country": "United Arab Emirates",
+    "flights": 112
   },
   {
     "country": "Poland",
-    "flights": 76
+    "flights": 109
+  },
+  {
+    "country": "Switzerland",
+    "flights": 96
+  },
+  {
+    "country": "Canada",
+    "flights": 92
+  },
+  {
+    "country": "Kingdom of the Netherlands",
+    "flights": 92
+  },
+  {
+    "country": "Taiwan",
+    "flights": 88
   },
   {
     "country": "Thailand",
-    "flights": 74
-  },
-  {
-    "country": "Hungary",
-    "flights": 67
+    "flights": 77
   },
   {
     "country": "Singapore",
-    "flights": 67
+    "flights": 72
   },
   {
     "country": "Malaysia",
-    "flights": 57
+    "flights": 71
   },
   {
     "country": "Qatar",
-    "flights": 51
+    "flights": 54
+  },
+  {
+    "country": "Greece",
+    "flights": 52
   }
 ]

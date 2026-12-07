@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 3781
+    "flights": 4104
   },
   {
-    "airport": "YSSY",
-    "flights": 21
-  },
-  {
-    "airport": "UUEE",
-    "flights": 19
-  },
-  {
-    "airport": "RCTP",
-    "flights": 19
+    "airport": "LSZH",
+    "flights": 26
   },
   {
     "airport": "EDDF",
-    "flights": 17
+    "flights": 22
   },
   {
-    "airport": "EIDW",
-    "flights": 17
+    "airport": "RJTT",
+    "flights": 21
   },
   {
     "airport": "EGLL",
-    "flights": 15
-  },
-  {
-    "airport": "VIDP",
-    "flights": 15
-  },
-  {
-    "airport": "LFPO",
-    "flights": 14
-  },
-  {
-    "airport": "LIMC",
-    "flights": 14
-  },
-  {
-    "airport": "LOWW",
-    "flights": 14
+    "flights": 21
   },
   {
     "airport": "EGKK",
+    "flights": 19
+  },
+  {
+    "airport": "KSFO",
+    "flights": 19
+  },
+  {
+    "airport": "KATL",
+    "flights": 18
+  },
+  {
+    "airport": "LFPO",
+    "flights": 17
+  },
+  {
+    "airport": "WSSS",
+    "flights": 17
+  },
+  {
+    "airport": "LTFM",
+    "flights": 15
+  },
+  {
+    "airport": "EHAM",
+    "flights": 15
+  },
+  {
+    "airport": "VHHH",
+    "flights": 15
+  },
+  {
+    "airport": "EKCH",
+    "flights": 15
+  },
+  {
+    "airport": "YSSY",
+    "flights": 15
+  },
+  {
+    "airport": "KLAS",
+    "flights": 15
+  },
+  {
+    "airport": "RCTP",
+    "flights": 15
+  },
+  {
+    "airport": "YPPH",
     "flights": 14
   },
   {
-    "airport": "VGHS",
+    "airport": "VIDP",
+    "flights": 13
+  },
+  {
+    "airport": "LFBO",
+    "flights": 13
+  },
+  {
+    "airport": "LIMC",
+    "flights": 13
+  },
+  {
+    "airport": "EIDW",
     "flights": 13
   },
   {
     "airport": "EDDB",
-    "flights": 13
-  },
-  {
-    "airport": "YMML",
-    "flights": 13
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 13
-  },
-  {
-    "airport": "LEBL",
     "flights": 12
   },
   {
-    "airport": "LEMD",
-    "flights": 11
+    "airport": "LKPR",
+    "flights": 12
   },
   {
-    "airport": "VTBS",
-    "flights": 11
-  },
-  {
-    "airport": "RJTT",
-    "flights": 11
-  },
-  {
-    "airport": "EHAM",
-    "flights": 11
-  },
-  {
-    "airport": "LSZH",
-    "flights": 11
-  },
-  {
-    "airport": "LGAV",
-    "flights": 10
-  },
-  {
-    "airport": "CYYC",
-    "flights": 10
-  },
-  {
-    "airport": "KSFO",
-    "flights": 10
+    "airport": "VGHS",
+    "flights": 12
   }
 ]
