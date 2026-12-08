@@ -1,42 +1,42 @@
 [
   {
     "airport": "unknown",
-    "flights": 4104
-  },
-  {
-    "airport": "LSZH",
-    "flights": 26
+    "flights": 4604
   },
   {
     "airport": "EDDF",
-    "flights": 22
+    "flights": 28
   },
   {
     "airport": "RJTT",
-    "flights": 21
+    "flights": 25
+  },
+  {
+    "airport": "LSZH",
+    "flights": 24
   },
   {
     "airport": "EGLL",
+    "flights": 24
+  },
+  {
+    "airport": "YSSY",
     "flights": 21
   },
   {
-    "airport": "KSFO",
-    "flights": 19
-  },
-  {
-    "airport": "EGKK",
-    "flights": 19
-  },
-  {
-    "airport": "KATL",
-    "flights": 18
-  },
-  {
-    "airport": "WSSS",
-    "flights": 17
+    "airport": "LOWW",
+    "flights": 20
   },
   {
     "airport": "LFPO",
+    "flights": 18
+  },
+  {
+    "airport": "LEBL",
+    "flights": 18
+  },
+  {
+    "airport": "EGKK",
     "flights": 17
   }
 ]
