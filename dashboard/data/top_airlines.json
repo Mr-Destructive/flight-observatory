@@ -1,42 +1,42 @@
 [
   {
     "airline": "unknown",
-    "flights": 1159
+    "flights": 1228
   },
   {
     "airline": "Federal Express",
-    "flights": 179
+    "flights": 190
   },
   {
     "airline": "Ryanair",
-    "flights": 160
+    "flights": 188
   },
   {
     "airline": "United Parcel Service",
-    "flights": 148
+    "flights": 130
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 136
+    "flights": 128
   },
   {
     "airline": "United Airlines",
-    "flights": 111
-  },
-  {
-    "airline": "Turkish Airlines",
-    "flights": 103
-  },
-  {
-    "airline": "Qatar Airways",
-    "flights": 100
-  },
-  {
-    "airline": "easyJet",
-    "flights": 99
+    "flights": 106
   },
   {
     "airline": "American Airlines",
+    "flights": 104
+  },
+  {
+    "airline": "IndiGo Airlines",
+    "flights": 99
+  },
+  {
+    "airline": "Turkish Airlines",
+    "flights": 94
+  },
+  {
+    "airline": "easyJet",
     "flights": 93
   }
 ]

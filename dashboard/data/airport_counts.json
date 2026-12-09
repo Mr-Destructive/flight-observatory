@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 4604
-  },
-  {
-    "airport": "EDDF",
-    "flights": 28
-  },
-  {
-    "airport": "RJTT",
-    "flights": 25
+    "flights": 4619
   },
   {
     "airport": "LSZH",
-    "flights": 24
+    "flights": 43
   },
   {
-    "airport": "EGLL",
+    "airport": "SKBO",
+    "flights": 27
+  },
+  {
+    "airport": "LKPR",
     "flights": 24
   },
   {
     "airport": "YSSY",
-    "flights": 21
-  },
-  {
-    "airport": "LOWW",
-    "flights": 20
-  },
-  {
-    "airport": "LFPO",
-    "flights": 18
-  },
-  {
-    "airport": "LEBL",
-    "flights": 18
-  },
-  {
-    "airport": "EGKK",
-    "flights": 17
-  },
-  {
-    "airport": "LKPR",
-    "flights": 16
+    "flights": 24
   },
   {
     "airport": "EHAM",
+    "flights": 24
+  },
+  {
+    "airport": "EGLL",
+    "flights": 20
+  },
+  {
+    "airport": "RJTT",
+    "flights": 18
+  },
+  {
+    "airport": "UUEE",
+    "flights": 17
+  },
+  {
+    "airport": "LFPO",
     "flights": 16
   },
   {
-    "airport": "YPPH",
-    "flights": 16
+    "airport": "EDDF",
+    "flights": 15
   },
   {
-    "airport": "LFBO",
-    "flights": 16
+    "airport": "CYYZ",
+    "flights": 15
+  },
+  {
+    "airport": "LFSB",
+    "flights": 14
+  },
+  {
+    "airport": "ENGM",
+    "flights": 14
+  },
+  {
+    "airport": "WSSS",
+    "flights": 14
   },
   {
     "airport": "LTFM",
     "flights": 14
   },
   {
-    "airport": "SKBO",
+    "airport": "LEBL",
     "flights": 14
   },
   {
-    "airport": "LEMD",
-    "flights": 12
+    "airport": "EGKK",
+    "flights": 14
   },
   {
-    "airport": "EFHK",
-    "flights": 12
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 12
-  },
-  {
-    "airport": "LIMC",
-    "flights": 11
+    "airport": "LFBO",
+    "flights": 14
   },
   {
     "airport": "EKCH",
+    "flights": 13
+  },
+  {
+    "airport": "LIMC",
+    "flights": 12
+  },
+  {
+    "airport": "VHHH",
+    "flights": 12
+  },
+  {
+    "airport": "EIDW",
+    "flights": 12
+  },
+  {
+    "airport": "VIDP",
     "flights": 11
   },
   {
-    "airport": "EYVI",
+    "airport": "LFPG",
     "flights": 11
-  },
-  {
-    "airport": "KDTW",
-    "flights": 11
-  },
-  {
-    "airport": "KBOS",
-    "flights": 11
-  },
-  {
-    "airport": "KATL",
-    "flights": 10
   }
 ]
