@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 4619
+    "flights": 7663
   },
   {
-    "airport": "LSZH",
-    "flights": 43
+    "airport": "CYYZ",
+    "flights": 63
+  },
+  {
+    "airport": "KATL",
+    "flights": 49
+  },
+  {
+    "airport": "KDFW",
+    "flights": 32
   },
   {
     "airport": "SKBO",
-    "flights": 27
+    "flights": 30
   },
   {
-    "airport": "LKPR",
-    "flights": 24
+    "airport": "KDTW",
+    "flights": 25
   },
   {
-    "airport": "YSSY",
-    "flights": 24
-  },
-  {
-    "airport": "EHAM",
+    "airport": "KMSP",
     "flights": 24
   },
   {
     "airport": "EGLL",
+    "flights": 24
+  },
+  {
+    "airport": "VIDP",
+    "flights": 23
+  },
+  {
+    "airport": "KMCO",
+    "flights": 21
+  },
+  {
+    "airport": "KEWR",
     "flights": 20
   },
   {
-    "airport": "RJTT",
+    "airport": "LFPO",
+    "flights": 19
+  },
+  {
+    "airport": "KORD",
+    "flights": 19
+  },
+  {
+    "airport": "KDEN",
     "flights": 18
   },
   {
-    "airport": "UUEE",
+    "airport": "KSLC",
     "flights": 17
   },
   {
-    "airport": "LFPO",
-    "flights": 16
-  },
-  {
-    "airport": "EDDF",
-    "flights": 15
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 15
-  },
-  {
-    "airport": "LFSB",
-    "flights": 14
-  },
-  {
-    "airport": "ENGM",
-    "flights": 14
-  },
-  {
-    "airport": "WSSS",
-    "flights": 14
+    "airport": "KIAD",
+    "flights": 17
   },
   {
     "airport": "LTFM",
+    "flights": 17
+  },
+  {
+    "airport": "CYUL",
+    "flights": 16
+  },
+  {
+    "airport": "YPPH",
+    "flights": 16
+  },
+  {
+    "airport": "LSZH",
+    "flights": 16
+  },
+  {
+    "airport": "KSFO",
+    "flights": 16
+  },
+  {
+    "airport": "UUEE",
+    "flights": 16
+  },
+  {
+    "airport": "CYYC",
+    "flights": 15
+  },
+  {
+    "airport": "EDDF",
     "flights": 14
   },
   {
     "airport": "LEBL",
     "flights": 14
-  },
-  {
-    "airport": "EGKK",
-    "flights": 14
-  },
-  {
-    "airport": "LFBO",
-    "flights": 14
-  },
-  {
-    "airport": "EKCH",
-    "flights": 13
-  },
-  {
-    "airport": "LIMC",
-    "flights": 12
-  },
-  {
-    "airport": "VHHH",
-    "flights": 12
-  },
-  {
-    "airport": "EIDW",
-    "flights": 12
-  },
-  {
-    "airport": "VIDP",
-    "flights": 11
-  },
-  {
-    "airport": "LFPG",
-    "flights": 11
   }
 ]
