@@ -1,42 +1,42 @@
 [
   {
     "airport": "unknown",
-    "flights": 7663
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 63
-  },
-  {
-    "airport": "KATL",
-    "flights": 49
+    "flights": 9011
   },
   {
     "airport": "KDFW",
-    "flights": 32
+    "flights": 51
   },
   {
-    "airport": "SKBO",
-    "flights": 30
+    "airport": "CYYC",
+    "flights": 38
   },
   {
-    "airport": "KDTW",
-    "flights": 25
+    "airport": "CYYZ",
+    "flights": 34
   },
   {
-    "airport": "KMSP",
-    "flights": 24
+    "airport": "KATL",
+    "flights": 33
   },
   {
     "airport": "EGLL",
-    "flights": 24
+    "flights": 29
   },
   {
-    "airport": "VIDP",
+    "airport": "SKBO",
+    "flights": 27
+  },
+  {
+    "airport": "KDEN",
+    "flights": 23
+  },
+  {
+    "airport": "KAUS",
     "flights": 23
   },
   {
     "airport": "KMCO",
-    "flights": 21
+    "flights": 22
   }
 ]
