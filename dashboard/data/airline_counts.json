@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 3546
+    "flights": 2982
   },
   {
     "airline": "American Airlines",
-    "flights": 460
-  },
-  {
-    "airline": "Southwest Airlines",
-    "flights": 460
+    "flights": 457
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 447
+    "flights": 441
+  },
+  {
+    "airline": "Southwest Airlines",
+    "flights": 422
   },
   {
     "airline": "United Airlines",
-    "flights": 362
+    "flights": 368
   },
   {
     "airline": "Ryanair",
-    "flights": 350
-  },
-  {
-    "airline": "SkyWest",
-    "flights": 160
+    "flights": 310
   },
   {
     "airline": "Turkish Airlines",
-    "flights": 147
+    "flights": 167
   },
   {
-    "airline": "JetBlue Airways",
-    "flights": 125
+    "airline": "SkyWest",
+    "flights": 139
   },
   {
     "airline": "easyJet",
-    "flights": 125
+    "flights": 118
   },
   {
-    "airline": "Republic Airlines",
-    "flights": 123
-  },
-  {
-    "airline": "NetJets",
-    "flights": 99
+    "airline": "JetBlue Airways",
+    "flights": 117
   },
   {
     "airline": "IndiGo Airlines",
-    "flights": 92
+    "flights": 114
   },
   {
-    "airline": "Envoy Air",
-    "flights": 90
-  },
-  {
-    "airline": "British Airways",
-    "flights": 90
-  },
-  {
-    "airline": "Frontier Airlines",
-    "flights": 86
+    "airline": "Republic Airlines",
+    "flights": 98
   },
   {
     "airline": "Lufthansa",
-    "flights": 86
+    "flights": 88
+  },
+  {
+    "airline": "British Airways",
+    "flights": 88
   },
   {
     "airline": "Emirates",
+    "flights": 87
+  },
+  {
+    "airline": "Envoy Air",
     "flights": 86
   },
   {
-    "airline": "United Parcel Service",
-    "flights": 84
-  },
-  {
-    "airline": "Air Canada",
-    "flights": 80
-  },
-  {
-    "airline": "Air France",
+    "airline": "Frontier Airlines",
     "flights": 77
   },
   {
-    "airline": "Pegasus Airlines",
-    "flights": 73
-  },
-  {
-    "airline": "Scandinavian Airlines System",
-    "flights": 71
+    "airline": "Air Canada",
+    "flights": 76
   },
   {
     "airline": "KLM Royal Dutch Airlines",
-    "flights": 69
+    "flights": 76
   },
   {
-    "airline": "Alaska Airlines",
-    "flights": 68
+    "airline": "Air France",
+    "flights": 76
+  },
+  {
+    "airline": "NetJets",
+    "flights": 73
+  },
+  {
+    "airline": "United Parcel Service",
+    "flights": 67
+  },
+  {
+    "airline": "Pegasus Airlines",
+    "flights": 67
+  },
+  {
+    "airline": "PSA Airlines",
+    "flights": 65
+  },
+  {
+    "airline": "Etihad Airways",
+    "flights": 65
   }
 ]

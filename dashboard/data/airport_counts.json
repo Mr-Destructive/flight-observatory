@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 9011
-  },
-  {
-    "airport": "KDFW",
-    "flights": 51
-  },
-  {
-    "airport": "CYYC",
-    "flights": 38
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 34
-  },
-  {
-    "airport": "KATL",
-    "flights": 33
-  },
-  {
-    "airport": "EGLL",
-    "flights": 29
+    "flights": 8040
   },
   {
     "airport": "SKBO",
-    "flights": 27
+    "flights": 37
   },
   {
-    "airport": "KAUS",
-    "flights": 23
+    "airport": "KATL",
+    "flights": 32
   },
   {
-    "airport": "KDEN",
-    "flights": 23
+    "airport": "KDFW",
+    "flights": 32
   },
   {
-    "airport": "KMCO",
-    "flights": 22
+    "airport": "EGLL",
+    "flights": 30
+  },
+  {
+    "airport": "CYYZ",
+    "flights": 29
   },
   {
     "airport": "KORD",
-    "flights": 21
+    "flights": 23
   },
   {
     "airport": "LSZH",
-    "flights": 21
-  },
-  {
-    "airport": "LFPO",
-    "flights": 20
-  },
-  {
-    "airport": "LEBL",
-    "flights": 20
-  },
-  {
-    "airport": "KLGA",
-    "flights": 20
+    "flights": 22
   },
   {
     "airport": "LTFM",
+    "flights": 21
+  },
+  {
+    "airport": "KEWR",
+    "flights": 21
+  },
+  {
+    "airport": "KMCO",
     "flights": 20
   },
   {
-    "airport": "LOWW",
+    "airport": "KBOS",
+    "flights": 18
+  },
+  {
+    "airport": "CYYC",
+    "flights": 18
+  },
+  {
+    "airport": "KSAN",
+    "flights": 17
+  },
+  {
+    "airport": "KDEN",
+    "flights": 17
+  },
+  {
+    "airport": "VIDP",
+    "flights": 16
+  },
+  {
+    "airport": "VHHH",
     "flights": 16
   },
   {
     "airport": "EHAM",
+    "flights": 16
+  },
+  {
+    "airport": "KLGA",
+    "flights": 16
+  },
+  {
+    "airport": "EGKK",
+    "flights": 16
+  },
+  {
+    "airport": "KAUS",
+    "flights": 16
+  },
+  {
+    "airport": "KSLC",
     "flights": 15
   },
   {
-    "airport": "VIDP",
-    "flights": 15
-  },
-  {
-    "airport": "KBOS",
-    "flights": 15
-  },
-  {
-    "airport": "KSAN",
+    "airport": "RCTP",
     "flights": 14
   },
   {
-    "airport": "KJFK",
+    "airport": "KMSP",
     "flights": 14
   },
   {
-    "airport": "LGAV",
-    "flights": 13
-  },
-  {
-    "airport": "KPHX",
-    "flights": 13
-  },
-  {
-    "airport": "EKCH",
-    "flights": 13
+    "airport": "LEBL",
+    "flights": 14
   }
 ]
