@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 6315
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 30
-  },
-  {
-    "airport": "EGLL",
-    "flights": 28
-  },
-  {
-    "airport": "KORD",
-    "flights": 28
+    "flights": 6595
   },
   {
     "airport": "KATL",
-    "flights": 25
+    "flights": 58
+  },
+  {
+    "airport": "KORD",
+    "flights": 37
   },
   {
     "airport": "KDFW",
-    "flights": 24
+    "flights": 35
+  },
+  {
+    "airport": "CYYZ",
+    "flights": 33
   },
   {
     "airport": "SKBO",
-    "flights": 24
-  },
-  {
-    "airport": "KMSP",
-    "flights": 22
-  },
-  {
-    "airport": "LSZH",
-    "flights": 21
-  },
-  {
-    "airport": "EHAM",
-    "flights": 19
-  },
-  {
-    "airport": "EDDF",
-    "flights": 18
-  },
-  {
-    "airport": "VHHH",
-    "flights": 18
-  },
-  {
-    "airport": "VABB",
-    "flights": 16
-  },
-  {
-    "airport": "LEBL",
-    "flights": 16
-  },
-  {
-    "airport": "LFPG",
-    "flights": 15
-  },
-  {
-    "airport": "KLGA",
-    "flights": 14
-  },
-  {
-    "airport": "UUEE",
-    "flights": 14
-  },
-  {
-    "airport": "RJTT",
-    "flights": 13
-  },
-  {
-    "airport": "KAUS",
-    "flights": 13
-  },
-  {
-    "airport": "LGAV",
-    "flights": 12
-  },
-  {
-    "airport": "KBOS",
-    "flights": 12
-  },
-  {
-    "airport": "RCTP",
-    "flights": 12
-  },
-  {
-    "airport": "LHBP",
-    "flights": 11
-  },
-  {
-    "airport": "EFHK",
-    "flights": 11
+    "flights": 29
   },
   {
     "airport": "KMCO",
-    "flights": 11
+    "flights": 25
+  },
+  {
+    "airport": "KMSP",
+    "flights": 25
+  },
+  {
+    "airport": "CYUL",
+    "flights": 21
+  },
+  {
+    "airport": "KAUS",
+    "flights": 19
+  },
+  {
+    "airport": "KDTW",
+    "flights": 19
+  },
+  {
+    "airport": "EGLL",
+    "flights": 18
+  },
+  {
+    "airport": "LSZH",
+    "flights": 18
+  },
+  {
+    "airport": "EGKK",
+    "flights": 17
+  },
+  {
+    "airport": "VIDP",
+    "flights": 16
+  },
+  {
+    "airport": "EDDF",
+    "flights": 16
+  },
+  {
+    "airport": "KDEN",
+    "flights": 16
+  },
+  {
+    "airport": "CYYC",
+    "flights": 16
+  },
+  {
+    "airport": "LFBO",
+    "flights": 16
+  },
+  {
+    "airport": "EIDW",
+    "flights": 16
+  },
+  {
+    "airport": "EHAM",
+    "flights": 16
+  },
+  {
+    "airport": "EFHK",
+    "flights": 15
+  },
+  {
+    "airport": "YMML",
+    "flights": 15
+  },
+  {
+    "airport": "VHHH",
+    "flights": 15
+  },
+  {
+    "airport": "VABB",
+    "flights": 14
   }
 ]

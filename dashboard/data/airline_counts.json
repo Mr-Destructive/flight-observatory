@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 1609
-  },
-  {
-    "airline": "American Airlines",
-    "flights": 330
-  },
-  {
-    "airline": "Ryanair",
-    "flights": 329
-  },
-  {
-    "airline": "Southwest Airlines",
-    "flights": 325
+    "flights": 1837
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 320
+    "flights": 399
+  },
+  {
+    "airline": "American Airlines",
+    "flights": 382
+  },
+  {
+    "airline": "Ryanair",
+    "flights": 351
+  },
+  {
+    "airline": "Southwest Airlines",
+    "flights": 301
   },
   {
     "airline": "United Airlines",
-    "flights": 195
-  },
-  {
-    "airline": "IndiGo Airlines",
-    "flights": 129
+    "flights": 260
   },
   {
     "airline": "Turkish Airlines",
-    "flights": 127
+    "flights": 144
+  },
+  {
+    "airline": "SkyWest",
+    "flights": 119
+  },
+  {
+    "airline": "IndiGo Airlines",
+    "flights": 118
   },
   {
     "airline": "easyJet",
+    "flights": 117
+  },
+  {
+    "airline": "Lufthansa",
     "flights": 107
   },
   {
     "airline": "JetBlue Airways",
-    "flights": 99
-  },
-  {
-    "airline": "Lufthansa",
-    "flights": 98
-  },
-  {
-    "airline": "British Airways",
-    "flights": 88
+    "flights": 105
   },
   {
     "airline": "Republic Airlines",
-    "flights": 82
+    "flights": 93
   },
   {
-    "airline": "Qatar Airways",
-    "flights": 80
-  },
-  {
-    "airline": "SkyWest",
-    "flights": 79
-  },
-  {
-    "airline": "Pegasus Airlines",
-    "flights": 74
+    "airline": "British Airways",
+    "flights": 81
   },
   {
     "airline": "Envoy Air",
-    "flights": 72
+    "flights": 80
   },
   {
-    "airline": "Wizz Air",
-    "flights": 68
-  },
-  {
-    "airline": "Air India Limited",
-    "flights": 65
-  },
-  {
-    "airline": "Frontier Airlines",
-    "flights": 65
+    "airline": "Pegasus Airlines",
+    "flights": 70
   },
   {
     "airline": "Air France",
-    "flights": 65
+    "flights": 69
   },
   {
     "airline": "Scandinavian Airlines System",
-    "flights": 64
+    "flights": 68
   },
   {
-    "airline": "Air China",
+    "airline": "NetJets",
+    "flights": 68
+  },
+  {
+    "airline": "Qatar Airways",
     "flights": 63
+  },
+  {
+    "airline": "Frontier Airlines",
+    "flights": 62
+  },
+  {
+    "airline": "TAM Brazilian Airlines",
+    "flights": 60
+  },
+  {
+    "airline": "Air Canada",
+    "flights": 59
   },
   {
     "airline": "Emirates",
-    "flights": 63
+    "flights": 59
   },
   {
-    "airline": "China Southern Airlines",
-    "flights": 61
+    "airline": "Wizz Air",
+    "flights": 57
   }
 ]
