@@ -1,74 +1,74 @@
 [
   {
     "altitude_band_m": -1000,
-    "flights": 56
+    "flights": 66
   },
   {
     "altitude_band_m": 0,
-    "flights": 993
+    "flights": 1715
   },
   {
     "altitude_band_m": 1000,
-    "flights": 520
+    "flights": 1073
   },
   {
     "altitude_band_m": 2000,
-    "flights": 402
+    "flights": 577
   },
   {
     "altitude_band_m": 3000,
-    "flights": 343
+    "flights": 425
   },
   {
     "altitude_band_m": 4000,
-    "flights": 278
+    "flights": 359
   },
   {
     "altitude_band_m": 5000,
-    "flights": 289
+    "flights": 267
   },
   {
     "altitude_band_m": 6000,
-    "flights": 293
+    "flights": 343
   },
   {
     "altitude_band_m": 7000,
-    "flights": 394
+    "flights": 398
   },
   {
     "altitude_band_m": 8000,
-    "flights": 427
+    "flights": 440
   },
   {
     "altitude_band_m": 9000,
-    "flights": 643
+    "flights": 669
   },
   {
     "altitude_band_m": 10000,
-    "flights": 1645
+    "flights": 1714
   },
   {
     "altitude_band_m": 11000,
-    "flights": 1241
+    "flights": 1186
   },
   {
     "altitude_band_m": 12000,
-    "flights": 248
+    "flights": 332
   },
   {
     "altitude_band_m": 13000,
-    "flights": 99
+    "flights": 189
   },
   {
     "altitude_band_m": 14000,
-    "flights": 5
+    "flights": 20
   },
   {
     "altitude_band_m": 17000,
     "flights": 1
   },
   {
-    "altitude_band_m": 18000,
+    "altitude_band_m": 19000,
     "flights": 1
   },
   {
@@ -76,19 +76,27 @@
     "flights": 1
   },
   {
-    "altitude_band_m": 23000,
-    "flights": 1
-  },
-  {
-    "altitude_band_m": 24000,
-    "flights": 1
-  },
-  {
-    "altitude_band_m": 27000,
+    "altitude_band_m": 22000,
     "flights": 2
   },
   {
-    "altitude_band_m": 34000,
+    "altitude_band_m": 24000,
+    "flights": 2
+  },
+  {
+    "altitude_band_m": 27000,
+    "flights": 1
+  },
+  {
+    "altitude_band_m": 30000,
+    "flights": 1
+  },
+  {
+    "altitude_band_m": 31000,
+    "flights": 2
+  },
+  {
+    "altitude_band_m": 38000,
     "flights": 1
   }
 ]

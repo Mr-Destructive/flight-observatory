@@ -1,82 +1,74 @@
 [
   {
     "airport": "unknown",
-    "flights": 6595
-  },
-  {
-    "airport": "KATL",
-    "flights": 58
+    "flights": 8475
   },
   {
     "airport": "KORD",
     "flights": 37
   },
   {
-    "airport": "KDFW",
-    "flights": 35
+    "airport": "KATL",
+    "flights": 36
   },
   {
-    "airport": "CYYZ",
-    "flights": 33
+    "airport": "KDEN",
+    "flights": 36
   },
   {
     "airport": "SKBO",
-    "flights": 29
+    "flights": 28
   },
   {
-    "airport": "KMCO",
-    "flights": 25
+    "airport": "KDFW",
+    "flights": 27
+  },
+  {
+    "airport": "CYYZ",
+    "flights": 27
+  },
+  {
+    "airport": "UUEE",
+    "flights": 24
   },
   {
     "airport": "KMSP",
-    "flights": 25
+    "flights": 23
   },
   {
-    "airport": "CYUL",
-    "flights": 21
+    "airport": "KSFO",
+    "flights": 23
+  },
+  {
+    "airport": "KLGA",
+    "flights": 23
   },
   {
     "airport": "KAUS",
-    "flights": 19
+    "flights": 22
   },
   {
-    "airport": "KDTW",
+    "airport": "KSEA",
     "flights": 19
   },
   {
     "airport": "EGLL",
+    "flights": 19
+  },
+  {
+    "airport": "KDCA",
+    "flights": 19
+  },
+  {
+    "airport": "EFHK",
     "flights": 18
   },
   {
-    "airport": "LSZH",
+    "airport": "KPHX",
     "flights": 18
   },
   {
-    "airport": "EGKK",
-    "flights": 17
-  },
-  {
-    "airport": "VIDP",
-    "flights": 16
-  },
-  {
-    "airport": "EDDF",
-    "flights": 16
-  },
-  {
-    "airport": "KDEN",
-    "flights": 16
-  },
-  {
-    "airport": "CYYC",
-    "flights": 16
-  },
-  {
-    "airport": "LFBO",
-    "flights": 16
-  },
-  {
-    "airport": "EIDW",
+    "airport": "KLAS",
     "flights": 16
   },
   {
@@ -84,19 +76,27 @@
     "flights": 16
   },
   {
-    "airport": "EFHK",
+    "airport": "KSAN",
     "flights": 15
   },
   {
     "airport": "YMML",
-    "flights": 15
-  },
-  {
-    "airport": "VHHH",
-    "flights": 15
-  },
-  {
-    "airport": "VABB",
     "flights": 14
+  },
+  {
+    "airport": "LFPO",
+    "flights": 13
+  },
+  {
+    "airport": "LSZH",
+    "flights": 13
+  },
+  {
+    "airport": "LOWW",
+    "flights": 13
+  },
+  {
+    "airport": "CYYC",
+    "flights": 13
   }
 ]
