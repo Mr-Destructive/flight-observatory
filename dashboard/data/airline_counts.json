@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 3485
+    "flights": 1441
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 504
-  },
-  {
-    "airline": "United Airlines",
-    "flights": 504
+    "flights": 195
   },
   {
     "airline": "American Airlines",
-    "flights": 474
+    "flights": 184
   },
   {
-    "airline": "Southwest Airlines",
-    "flights": 465
-  },
-  {
-    "airline": "SkyWest",
-    "flights": 223
+    "airline": "Federal Express",
+    "flights": 177
   },
   {
     "airline": "Ryanair",
-    "flights": 164
+    "flights": 177
   },
   {
-    "airline": "Alaska Airlines",
-    "flights": 152
+    "airline": "United Airlines",
+    "flights": 133
   },
   {
     "airline": "Turkish Airlines",
-    "flights": 143
+    "flights": 119
   },
   {
-    "airline": "NetJets",
-    "flights": 139
-  },
-  {
-    "airline": "JetBlue Airways",
-    "flights": 137
-  },
-  {
-    "airline": "Republic Airlines",
-    "flights": 126
+    "airline": "IndiGo Airlines",
+    "flights": 103
   },
   {
     "airline": "easyJet",
-    "flights": 101
-  },
-  {
-    "airline": "Envoy Air",
-    "flights": 101
-  },
-  {
-    "airline": "Air Canada",
-    "flights": 84
-  },
-  {
-    "airline": "Frontier Airlines",
-    "flights": 75
-  },
-  {
-    "airline": "Lufthansa",
-    "flights": 71
-  },
-  {
-    "airline": "British Airways",
-    "flights": 69
-  },
-  {
-    "airline": "WestJet",
-    "flights": 68
-  },
-  {
-    "airline": "PSA Airlines",
-    "flights": 65
-  },
-  {
-    "airline": "TAM Brazilian Airlines",
-    "flights": 60
-  },
-  {
-    "airline": "Qatar Airways",
-    "flights": 58
-  },
-  {
-    "airline": "Bombardier Business Jet Solutions",
-    "flights": 55
+    "flights": 103
   },
   {
     "airline": "Emirates",
-    "flights": 54
+    "flights": 101
   },
   {
-    "airline": "Scandinavian Airlines System",
-    "flights": 51
+    "airline": "United Parcel Service",
+    "flights": 98
+  },
+  {
+    "airline": "Qatar Airways",
+    "flights": 93
+  },
+  {
+    "airline": "Lufthansa",
+    "flights": 88
+  },
+  {
+    "airline": "British Airways",
+    "flights": 79
+  },
+  {
+    "airline": "Southwest Airlines",
+    "flights": 76
+  },
+  {
+    "airline": "Pegasus Airlines",
+    "flights": 74
+  },
+  {
+    "airline": "All Nippon Airways",
+    "flights": 68
+  },
+  {
+    "airline": "Republic Airlines",
+    "flights": 63
+  },
+  {
+    "airline": "China Southern Airlines",
+    "flights": 62
+  },
+  {
+    "airline": "KLM Royal Dutch Airlines",
+    "flights": 62
+  },
+  {
+    "airline": "Air France",
+    "flights": 62
+  },
+  {
+    "airline": "Air India Limited",
+    "flights": 60
+  },
+  {
+    "airline": "JetBlue Airways",
+    "flights": 59
+  },
+  {
+    "airline": "Etihad Airways",
+    "flights": 59
+  },
+  {
+    "airline": "Japan Airlines Domestic",
+    "flights": 53
   }
 ]
