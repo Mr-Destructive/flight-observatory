@@ -1,42 +1,42 @@
 [
   {
     "airport": "unknown",
-    "flights": 5371
+    "flights": 4399
   },
   {
-    "airport": "CYYZ",
-    "flights": 32
+    "airport": "YPPH",
+    "flights": 30
+  },
+  {
+    "airport": "KSFO",
+    "flights": 24
   },
   {
     "airport": "LSZH",
-    "flights": 31
-  },
-  {
-    "airport": "EGLL",
-    "flights": 23
-  },
-  {
-    "airport": "SKBO",
     "flights": 21
   },
   {
-    "airport": "VHHH",
-    "flights": 19
-  },
-  {
-    "airport": "RJTT",
+    "airport": "CYYZ",
     "flights": 18
   },
   {
-    "airport": "LGAV",
-    "flights": 16
+    "airport": "WSSS",
+    "flights": 17
   },
   {
-    "airport": "KMSP",
-    "flights": 16
+    "airport": "RJTT",
+    "flights": 17
   },
   {
-    "airport": "CYYC",
-    "flights": 16
+    "airport": "OMAY",
+    "flights": 15
+  },
+  {
+    "airport": "KDFW",
+    "flights": 15
+  },
+  {
+    "airport": "KSEA",
+    "flights": 14
   }
 ]
