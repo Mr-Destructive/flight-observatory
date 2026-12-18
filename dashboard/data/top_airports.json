@@ -1,42 +1,42 @@
 [
   {
     "airport": "unknown",
-    "flights": 4399
+    "flights": 5191
+  },
+  {
+    "airport": "KDFW",
+    "flights": 33
+  },
+  {
+    "airport": "KDEN",
+    "flights": 26
+  },
+  {
+    "airport": "UUEE",
+    "flights": 22
   },
   {
     "airport": "YPPH",
-    "flights": 30
+    "flights": 20
   },
   {
-    "airport": "KSFO",
-    "flights": 24
+    "airport": "KSEA",
+    "flights": 19
   },
   {
-    "airport": "LSZH",
-    "flights": 21
+    "airport": "YMML",
+    "flights": 18
+  },
+  {
+    "airport": "KSLC",
+    "flights": 18
   },
   {
     "airport": "CYYZ",
     "flights": 18
   },
   {
-    "airport": "WSSS",
-    "flights": 17
-  },
-  {
-    "airport": "RJTT",
-    "flights": 17
-  },
-  {
-    "airport": "OMAY",
+    "airport": "KSFO",
     "flights": 15
-  },
-  {
-    "airport": "KDFW",
-    "flights": 15
-  },
-  {
-    "airport": "KSEA",
-    "flights": 14
   }
 ]
