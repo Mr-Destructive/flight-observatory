@@ -1,42 +1,42 @@
 [
   {
     "airline": "unknown",
-    "flights": 1113
+    "flights": 1071
   },
   {
     "airline": "Southwest Airlines",
-    "flights": 431
+    "flights": 432
   },
   {
     "airline": "American Airlines",
-    "flights": 338
-  },
-  {
-    "airline": "United Airlines",
-    "flights": 309
+    "flights": 355
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 306
+    "flights": 333
+  },
+  {
+    "airline": "United Airlines",
+    "flights": 310
   },
   {
     "airline": "SkyWest",
-    "flights": 178
-  },
-  {
-    "airline": "Federal Express",
-    "flights": 173
-  },
-  {
-    "airline": "United Parcel Service",
-    "flights": 135
+    "flights": 185
   },
   {
     "airline": "Alaska Airlines",
-    "flights": 122
+    "flights": 135
   },
   {
     "airline": "IndiGo Airlines",
-    "flights": 119
+    "flights": 124
+  },
+  {
+    "airline": "Federal Express",
+    "flights": 107
+  },
+  {
+    "airline": "JetBlue Airways",
+    "flights": 101
   }
 ]

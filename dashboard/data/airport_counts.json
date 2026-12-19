@@ -1,102 +1,102 @@
 [
   {
     "airport": "unknown",
-    "flights": 5191
+    "flights": 5050
   },
   {
     "airport": "KDFW",
-    "flights": 33
-  },
-  {
-    "airport": "KDEN",
-    "flights": 26
-  },
-  {
-    "airport": "UUEE",
-    "flights": 22
-  },
-  {
-    "airport": "YPPH",
-    "flights": 20
+    "flights": 30
   },
   {
     "airport": "KSEA",
-    "flights": 19
-  },
-  {
-    "airport": "KSLC",
-    "flights": 18
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 18
-  },
-  {
-    "airport": "YMML",
-    "flights": 18
-  },
-  {
-    "airport": "KORD",
-    "flights": 15
-  },
-  {
-    "airport": "CYYC",
-    "flights": 15
-  },
-  {
-    "airport": "KSAN",
-    "flights": 15
-  },
-  {
-    "airport": "KSFO",
-    "flights": 15
-  },
-  {
-    "airport": "WSSS",
-    "flights": 14
-  },
-  {
-    "airport": "YBBN",
-    "flights": 13
+    "flights": 28
   },
   {
     "airport": "KPHX",
-    "flights": 13
+    "flights": 28
   },
   {
-    "airport": "VTBS",
-    "flights": 12
+    "airport": "CYYZ",
+    "flights": 28
   },
   {
-    "airport": "VHHH",
-    "flights": 12
-  },
-  {
-    "airport": "YSSY",
-    "flights": 12
-  },
-  {
-    "airport": "RJTT",
-    "flights": 12
-  },
-  {
-    "airport": "KDTW",
-    "flights": 11
-  },
-  {
-    "airport": "VECC",
-    "flights": 11
+    "airport": "KDEN",
+    "flights": 23
   },
   {
     "airport": "SKBO",
-    "flights": 11
+    "flights": 22
+  },
+  {
+    "airport": "YMML",
+    "flights": 20
+  },
+  {
+    "airport": "UUEE",
+    "flights": 19
+  },
+  {
+    "airport": "VHHH",
+    "flights": 16
+  },
+  {
+    "airport": "KORD",
+    "flights": 16
+  },
+  {
+    "airport": "YSSY",
+    "flights": 15
+  },
+  {
+    "airport": "VTBS",
+    "flights": 15
+  },
+  {
+    "airport": "KMCO",
+    "flights": 15
+  },
+  {
+    "airport": "KATL",
+    "flights": 14
+  },
+  {
+    "airport": "KMSP",
+    "flights": 14
+  },
+  {
+    "airport": "KSLC",
+    "flights": 14
+  },
+  {
+    "airport": "KAUS",
+    "flights": 13
+  },
+  {
+    "airport": "RJTT",
+    "flights": 13
+  },
+  {
+    "airport": "CYUL",
+    "flights": 13
   },
   {
     "airport": "VIDP",
+    "flights": 12
+  },
+  {
+    "airport": "CYYC",
+    "flights": 12
+  },
+  {
+    "airport": "RCTP",
+    "flights": 12
+  },
+  {
+    "airport": "KSFO",
     "flights": 11
   },
   {
-    "airport": "KBNA",
+    "airport": "WSSS",
     "flights": 11
   }
 ]
