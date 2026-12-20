@@ -1,82 +1,66 @@
 [
   {
     "airport": "unknown",
-    "flights": 5050
+    "flights": 4859
   },
   {
-    "airport": "KDFW",
-    "flights": 30
-  },
-  {
-    "airport": "KSEA",
-    "flights": 28
-  },
-  {
-    "airport": "KPHX",
-    "flights": 28
+    "airport": "KDEN",
+    "flights": 45
   },
   {
     "airport": "CYYZ",
     "flights": 28
   },
   {
-    "airport": "KDEN",
-    "flights": 23
+    "airport": "VTBS",
+    "flights": 24
   },
   {
-    "airport": "SKBO",
+    "airport": "KDFW",
     "flights": 22
   },
   {
+    "airport": "KATL",
+    "flights": 21
+  },
+  {
     "airport": "YMML",
+    "flights": 21
+  },
+  {
+    "airport": "KPHX",
     "flights": 20
   },
   {
-    "airport": "UUEE",
+    "airport": "KAUS",
     "flights": 19
+  },
+  {
+    "airport": "RCTP",
+    "flights": 17
+  },
+  {
+    "airport": "KSEA",
+    "flights": 17
+  },
+  {
+    "airport": "SKBO",
+    "flights": 16
+  },
+  {
+    "airport": "KSFO",
+    "flights": 16
+  },
+  {
+    "airport": "RJTT",
+    "flights": 16
   },
   {
     "airport": "VHHH",
     "flights": 16
   },
   {
-    "airport": "KORD",
-    "flights": 16
-  },
-  {
-    "airport": "YSSY",
-    "flights": 15
-  },
-  {
-    "airport": "VTBS",
-    "flights": 15
-  },
-  {
-    "airport": "KMCO",
-    "flights": 15
-  },
-  {
-    "airport": "KATL",
-    "flights": 14
-  },
-  {
     "airport": "KMSP",
-    "flights": 14
-  },
-  {
-    "airport": "KSLC",
-    "flights": 14
-  },
-  {
-    "airport": "KAUS",
-    "flights": 13
-  },
-  {
-    "airport": "RJTT",
-    "flights": 13
-  },
-  {
-    "airport": "CYUL",
     "flights": 13
   },
   {
@@ -84,19 +68,35 @@
     "flights": 12
   },
   {
+    "airport": "KMCO",
+    "flights": 12
+  },
+  {
+    "airport": "YSSY",
+    "flights": 12
+  },
+  {
+    "airport": "KSLC",
+    "flights": 11
+  },
+  {
     "airport": "CYYC",
-    "flights": 12
-  },
-  {
-    "airport": "RCTP",
-    "flights": 12
-  },
-  {
-    "airport": "KSFO",
     "flights": 11
   },
   {
-    "airport": "WSSS",
+    "airport": "UUEE",
     "flights": 11
+  },
+  {
+    "airport": "KBOS",
+    "flights": 10
+  },
+  {
+    "airport": "KEWR",
+    "flights": 9
+  },
+  {
+    "airport": "VECC",
+    "flights": 9
   }
 ]
