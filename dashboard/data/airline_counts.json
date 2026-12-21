@@ -1,50 +1,42 @@
 [
   {
     "airline": "unknown",
-    "flights": 913
+    "flights": 854
   },
   {
     "airline": "Southwest Airlines",
-    "flights": 459
+    "flights": 390
   },
   {
     "airline": "American Airlines",
-    "flights": 364
+    "flights": 329
   },
   {
     "airline": "United Airlines",
-    "flights": 354
+    "flights": 284
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 337
+    "flights": 263
   },
   {
     "airline": "SkyWest",
-    "flights": 179
-  },
-  {
-    "airline": "Alaska Airlines",
-    "flights": 133
+    "flights": 156
   },
   {
     "airline": "IndiGo Airlines",
-    "flights": 117
+    "flights": 121
   },
   {
     "airline": "JetBlue Airways",
-    "flights": 105
+    "flights": 90
   },
   {
     "airline": "Frontier Airlines",
     "flights": 79
   },
   {
-    "airline": "United Parcel Service",
-    "flights": 63
-  },
-  {
-    "airline": "Envoy Air",
+    "airline": "Alaska Airlines",
     "flights": 61
   },
   {
@@ -52,27 +44,31 @@
     "flights": 61
   },
   {
-    "airline": "WestJet",
-    "flights": 58
+    "airline": "Qatar Airways",
+    "flights": 59
+  },
+  {
+    "airline": "Air India Limited",
+    "flights": 56
   },
   {
     "airline": "Air Canada",
-    "flights": 58
-  },
-  {
-    "airline": "Qatar Airways",
-    "flights": 57
-  },
-  {
-    "airline": "China Southern Airlines",
     "flights": 56
   },
   {
     "airline": "Turkish Airlines",
-    "flights": 54
+    "flights": 55
   },
   {
-    "airline": "Air India Limited",
+    "airline": "Virgin Australia",
+    "flights": 55
+  },
+  {
+    "airline": "Envoy Air",
+    "flights": 53
+  },
+  {
+    "airline": "China Southern Airlines",
     "flights": 53
   },
   {
@@ -80,23 +76,27 @@
     "flights": 53
   },
   {
+    "airline": "WestJet",
+    "flights": 52
+  },
+  {
     "airline": "Japan Airlines Domestic",
-    "flights": 52
-  },
-  {
-    "airline": "Korean Air",
-    "flights": 52
-  },
-  {
-    "airline": "All Nippon Airways",
     "flights": 51
   },
   {
-    "airline": "Air China",
+    "airline": "Etihad Airways",
+    "flights": 51
+  },
+  {
+    "airline": "Singapore Airlines",
     "flights": 50
   },
   {
-    "airline": "Cathay Pacific",
+    "airline": "Air China",
     "flights": 49
+  },
+  {
+    "airline": "British Airways",
+    "flights": 47
   }
 ]
