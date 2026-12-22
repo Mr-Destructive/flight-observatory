@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 854
+    "flights": 1088
   },
   {
     "airline": "Southwest Airlines",
-    "flights": 390
+    "flights": 287
+  },
+  {
+    "airline": "Ryanair",
+    "flights": 268
   },
   {
     "airline": "American Airlines",
-    "flights": 329
-  },
-  {
-    "airline": "United Airlines",
-    "flights": 284
+    "flights": 223
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 263
+    "flights": 188
   },
   {
-    "airline": "SkyWest",
-    "flights": 156
-  },
-  {
-    "airline": "IndiGo Airlines",
-    "flights": 121
-  },
-  {
-    "airline": "JetBlue Airways",
-    "flights": 90
-  },
-  {
-    "airline": "Frontier Airlines",
-    "flights": 79
-  },
-  {
-    "airline": "Alaska Airlines",
-    "flights": 61
-  },
-  {
-    "airline": "Emirates",
-    "flights": 61
-  },
-  {
-    "airline": "Qatar Airways",
-    "flights": 59
-  },
-  {
-    "airline": "Air India Limited",
-    "flights": 56
-  },
-  {
-    "airline": "Air Canada",
-    "flights": 56
+    "airline": "United Airlines",
+    "flights": 172
   },
   {
     "airline": "Turkish Airlines",
-    "flights": 55
+    "flights": 119
   },
   {
-    "airline": "Virgin Australia",
-    "flights": 55
+    "airline": "Alaska Airlines",
+    "flights": 112
   },
   {
-    "airline": "Envoy Air",
-    "flights": 53
+    "airline": "IndiGo Airlines",
+    "flights": 110
   },
   {
-    "airline": "China Southern Airlines",
-    "flights": 53
+    "airline": "Federal Express",
+    "flights": 104
+  },
+  {
+    "airline": "Wizz Air",
+    "flights": 90
+  },
+  {
+    "airline": "SkyWest",
+    "flights": 85
+  },
+  {
+    "airline": "Lufthansa",
+    "flights": 79
+  },
+  {
+    "airline": "KLM Royal Dutch Airlines",
+    "flights": 66
+  },
+  {
+    "airline": "Qatar Airways",
+    "flights": 66
   },
   {
     "airline": "Air France",
-    "flights": 53
-  },
-  {
-    "airline": "WestJet",
-    "flights": 52
+    "flights": 63
   },
   {
     "airline": "Japan Airlines Domestic",
-    "flights": 51
-  },
-  {
-    "airline": "Etihad Airways",
-    "flights": 51
-  },
-  {
-    "airline": "Singapore Airlines",
-    "flights": 50
-  },
-  {
-    "airline": "Air China",
-    "flights": 49
+    "flights": 61
   },
   {
     "airline": "British Airways",
-    "flights": 47
+    "flights": 60
+  },
+  {
+    "airline": "United Parcel Service",
+    "flights": 59
+  },
+  {
+    "airline": "Emirates",
+    "flights": 59
+  },
+  {
+    "airline": "All Nippon Airways",
+    "flights": 55
+  },
+  {
+    "airline": "Frontier Airlines",
+    "flights": 55
+  },
+  {
+    "airline": "Air Canada",
+    "flights": 55
+  },
+  {
+    "airline": "Air India Limited",
+    "flights": 53
+  },
+  {
+    "airline": "Qantas",
+    "flights": 53
   }
 ]
