@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 1088
+    "flights": 1033
   },
   {
     "airline": "Southwest Airlines",
-    "flights": 287
-  },
-  {
-    "airline": "Ryanair",
-    "flights": 268
+    "flights": 386
   },
   {
     "airline": "American Airlines",
-    "flights": 223
+    "flights": 257
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 188
+    "flights": 228
   },
   {
     "airline": "United Airlines",
-    "flights": 172
+    "flights": 214
   },
   {
-    "airline": "Turkish Airlines",
-    "flights": 119
-  },
-  {
-    "airline": "Alaska Airlines",
-    "flights": 112
-  },
-  {
-    "airline": "IndiGo Airlines",
-    "flights": 110
+    "airline": "Ryanair",
+    "flights": 156
   },
   {
     "airline": "Federal Express",
-    "flights": 104
-  },
-  {
-    "airline": "Wizz Air",
-    "flights": 90
+    "flights": 151
   },
   {
     "airline": "SkyWest",
-    "flights": 85
+    "flights": 127
   },
   {
-    "airline": "Lufthansa",
-    "flights": 79
-  },
-  {
-    "airline": "KLM Royal Dutch Airlines",
-    "flights": 66
-  },
-  {
-    "airline": "Qatar Airways",
-    "flights": 66
-  },
-  {
-    "airline": "Air France",
-    "flights": 63
-  },
-  {
-    "airline": "Japan Airlines Domestic",
-    "flights": 61
-  },
-  {
-    "airline": "British Airways",
-    "flights": 60
+    "airline": "Alaska Airlines",
+    "flights": 111
   },
   {
     "airline": "United Parcel Service",
-    "flights": 59
+    "flights": 103
+  },
+  {
+    "airline": "IndiGo Airlines",
+    "flights": 93
+  },
+  {
+    "airline": "Turkish Airlines",
+    "flights": 93
+  },
+  {
+    "airline": "Wizz Air",
+    "flights": 80
   },
   {
     "airline": "Emirates",
-    "flights": 59
+    "flights": 73
+  },
+  {
+    "airline": "Lufthansa",
+    "flights": 67
+  },
+  {
+    "airline": "Qatar Airways",
+    "flights": 67
+  },
+  {
+    "airline": "Air France",
+    "flights": 65
   },
   {
     "airline": "All Nippon Airways",
-    "flights": 55
-  },
-  {
-    "airline": "Frontier Airlines",
-    "flights": 55
+    "flights": 63
   },
   {
     "airline": "Air Canada",
-    "flights": 55
+    "flights": 63
   },
   {
-    "airline": "Air India Limited",
-    "flights": 53
+    "airline": "JetBlue Airways",
+    "flights": 63
   },
   {
-    "airline": "Qantas",
+    "airline": "Frontier Airlines",
+    "flights": 62
+  },
+  {
+    "airline": "Etihad Airways",
+    "flights": 61
+  },
+  {
+    "airline": "Virgin Australia",
+    "flights": 61
+  },
+  {
+    "airline": "Envoy Air",
+    "flights": 54
+  },
+  {
+    "airline": "Korean Air",
     "flights": 53
   }
 ]

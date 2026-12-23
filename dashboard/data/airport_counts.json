@@ -1,38 +1,50 @@
 [
   {
     "airport": "unknown",
-    "flights": 4564
+    "flights": 4739
+  },
+  {
+    "airport": "KDFW",
+    "flights": 40
   },
   {
     "airport": "CYYC",
-    "flights": 35
-  },
-  {
-    "airport": "KSEA",
-    "flights": 34
+    "flights": 27
   },
   {
     "airport": "KSFO",
-    "flights": 29
+    "flights": 25
   },
   {
-    "airport": "LSZH",
-    "flights": 26
+    "airport": "KSEA",
+    "flights": 25
   },
   {
-    "airport": "VHHH",
-    "flights": 21
+    "airport": "KSLC",
+    "flights": 24
   },
   {
     "airport": "YPPH",
     "flights": 20
   },
   {
-    "airport": "RJTT",
+    "airport": "CYYZ",
     "flights": 19
   },
   {
-    "airport": "KSLC",
+    "airport": "LSZH",
+    "flights": 19
+  },
+  {
+    "airport": "KMSP",
+    "flights": 17
+  },
+  {
+    "airport": "VTBS",
+    "flights": 17
+  },
+  {
+    "airport": "KDEN",
     "flights": 17
   },
   {
@@ -40,43 +52,19 @@
     "flights": 17
   },
   {
-    "airport": "ESSA",
+    "airport": "YSSY",
     "flights": 16
   },
   {
-    "airport": "KSAN",
+    "airport": "VHHH",
+    "flights": 16
+  },
+  {
+    "airport": "RJTT",
     "flights": 15
   },
   {
-    "airport": "EGLL",
-    "flights": 15
-  },
-  {
-    "airport": "EDDF",
-    "flights": 15
-  },
-  {
-    "airport": "LEBL",
-    "flights": 15
-  },
-  {
-    "airport": "YSSY",
-    "flights": 15
-  },
-  {
-    "airport": "EHAM",
-    "flights": 15
-  },
-  {
-    "airport": "EIDW",
-    "flights": 15
-  },
-  {
-    "airport": "LGAV",
-    "flights": 14
-  },
-  {
-    "airport": "KDFW",
+    "airport": "WSSS",
     "flights": 14
   },
   {
@@ -84,19 +72,31 @@
     "flights": 14
   },
   {
-    "airport": "UUEE",
+    "airport": "KAUS",
     "flights": 14
   },
   {
-    "airport": "VIDP",
-    "flights": 13
-  },
-  {
-    "airport": "VTBS",
-    "flights": 13
+    "airport": "YMML",
+    "flights": 14
   },
   {
     "airport": "LIMC",
     "flights": 13
+  },
+  {
+    "airport": "RJBB",
+    "flights": 13
+  },
+  {
+    "airport": "EHAM",
+    "flights": 12
+  },
+  {
+    "airport": "LFPO",
+    "flights": 11
+  },
+  {
+    "airport": "EDDP",
+    "flights": 11
   }
 ]
