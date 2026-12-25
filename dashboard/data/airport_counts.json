@@ -1,90 +1,54 @@
 [
   {
     "airport": "unknown",
-    "flights": 4841
+    "flights": 3515
   },
   {
-    "airport": "CYYC",
-    "flights": 27
-  },
-  {
-    "airport": "KMSP",
-    "flights": 26
-  },
-  {
-    "airport": "KSFO",
+    "airport": "UUEE",
     "flights": 25
   },
   {
-    "airport": "KDEN",
-    "flights": 22
-  },
-  {
-    "airport": "YPPH",
-    "flights": 21
-  },
-  {
-    "airport": "KDFW",
-    "flights": 20
-  },
-  {
-    "airport": "LIMC",
-    "flights": 19
-  },
-  {
-    "airport": "VTBS",
-    "flights": 18
-  },
-  {
-    "airport": "KSEA",
-    "flights": 17
-  },
-  {
-    "airport": "VHHH",
-    "flights": 17
-  },
-  {
-    "airport": "KPHX",
-    "flights": 16
-  },
-  {
-    "airport": "WSSS",
-    "flights": 16
+    "airport": "CYYZ",
+    "flights": 23
   },
   {
     "airport": "RJTT",
-    "flights": 16
+    "flights": 21
   },
   {
     "airport": "LSZH",
+    "flights": 21
+  },
+  {
+    "airport": "KSEA",
+    "flights": 20
+  },
+  {
+    "airport": "VABB",
+    "flights": 20
+  },
+  {
+    "airport": "VTBS",
+    "flights": 19
+  },
+  {
+    "airport": "VIDP",
     "flights": 16
   },
   {
-    "airport": "KSAN",
+    "airport": "KMSP",
     "flights": 15
   },
   {
-    "airport": "CYYZ",
+    "airport": "NZWL",
     "flights": 14
   },
   {
-    "airport": "LTFM",
+    "airport": "VHHH",
     "flights": 14
   },
   {
-    "airport": "VGHS",
-    "flights": 14
-  },
-  {
-    "airport": "CYVR",
-    "flights": 14
-  },
-  {
-    "airport": "YSSY",
-    "flights": 14
-  },
-  {
-    "airport": "KLAS",
+    "airport": "RJBB",
     "flights": 13
   },
   {
@@ -92,11 +56,47 @@
     "flights": 13
   },
   {
-    "airport": "YMML",
-    "flights": 13
+    "airport": "KDFW",
+    "flights": 12
   },
   {
-    "airport": "RJBB",
+    "airport": "CYYC",
     "flights": 12
+  },
+  {
+    "airport": "LGAV",
+    "flights": 11
+  },
+  {
+    "airport": "RCTP",
+    "flights": 11
+  },
+  {
+    "airport": "KSLC",
+    "flights": 10
+  },
+  {
+    "airport": "CYVR",
+    "flights": 10
+  },
+  {
+    "airport": "YSSY",
+    "flights": 10
+  },
+  {
+    "airport": "KSFO",
+    "flights": 10
+  },
+  {
+    "airport": "KORD",
+    "flights": 10
+  },
+  {
+    "airport": "LFPO",
+    "flights": 9
+  },
+  {
+    "airport": "VECC",
+    "flights": 9
   }
 ]
