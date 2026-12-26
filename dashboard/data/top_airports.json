@@ -1,42 +1,42 @@
 [
   {
     "airport": "unknown",
-    "flights": 3515
-  },
-  {
-    "airport": "UUEE",
-    "flights": 25
-  },
-  {
-    "airport": "CYYZ",
-    "flights": 23
-  },
-  {
-    "airport": "RJTT",
-    "flights": 21
+    "flights": 3376
   },
   {
     "airport": "LSZH",
     "flights": 21
   },
   {
-    "airport": "VABB",
-    "flights": 20
-  },
-  {
-    "airport": "KSEA",
-    "flights": 20
-  },
-  {
     "airport": "VTBS",
-    "flights": 19
+    "flights": 20
   },
   {
-    "airport": "VIDP",
+    "airport": "RJTT",
+    "flights": 18
+  },
+  {
+    "airport": "VABB",
     "flights": 16
   },
   {
-    "airport": "KMSP",
+    "airport": "YSSY",
     "flights": 15
+  },
+  {
+    "airport": "CYYZ",
+    "flights": 15
+  },
+  {
+    "airport": "CYVR",
+    "flights": 15
+  },
+  {
+    "airport": "LFPO",
+    "flights": 14
+  },
+  {
+    "airport": "VHHH",
+    "flights": 13
   }
 ]

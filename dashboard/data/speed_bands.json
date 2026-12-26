@@ -1,31 +1,31 @@
 [
   {
     "speed_band_ms": 0,
-    "flights": 696
+    "flights": 736
   },
   {
     "speed_band_ms": 50,
-    "flights": 395
+    "flights": 408
   },
   {
     "speed_band_ms": 100,
-    "flights": 489
+    "flights": 433
   },
   {
     "speed_band_ms": 150,
-    "flights": 860
+    "flights": 851
   },
   {
     "speed_band_ms": 200,
-    "flights": 1613
+    "flights": 1633
   },
   {
     "speed_band_ms": 250,
-    "flights": 669
+    "flights": 632
   },
   {
     "speed_band_ms": 300,
-    "flights": 85
+    "flights": 60
   },
   {
     "speed_band_ms": 350,
@@ -36,19 +36,27 @@
     "flights": 1
   },
   {
-    "speed_band_ms": 500,
-    "flights": 2
+    "speed_band_ms": 550,
+    "flights": 1
+  },
+  {
+    "speed_band_ms": 1050,
+    "flights": 1
   },
   {
     "speed_band_ms": 1200,
     "flights": 1
   },
   {
-    "speed_band_ms": 1550,
+    "speed_band_ms": 1450,
     "flights": 1
   },
   {
-    "speed_band_ms": 2100,
+    "speed_band_ms": 1850,
+    "flights": 1
+  },
+  {
+    "speed_band_ms": 2000,
     "flights": 1
   }
 ]
