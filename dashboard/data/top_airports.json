@@ -1,42 +1,42 @@
 [
   {
     "airport": "unknown",
-    "flights": 3376
+    "flights": 4513
   },
   {
-    "airport": "LSZH",
-    "flights": 21
+    "airport": "KDFW",
+    "flights": 23
   },
   {
-    "airport": "VTBS",
+    "airport": "RCTP",
     "flights": 20
   },
   {
-    "airport": "RJTT",
-    "flights": 18
-  },
-  {
-    "airport": "VABB",
-    "flights": 16
+    "airport": "KPHX",
+    "flights": 20
   },
   {
     "airport": "YSSY",
-    "flights": 15
+    "flights": 19
   },
   {
-    "airport": "CYYZ",
-    "flights": 15
+    "airport": "NZWL",
+    "flights": 18
   },
   {
-    "airport": "CYVR",
-    "flights": 15
+    "airport": "KSFO",
+    "flights": 18
   },
   {
-    "airport": "LFPO",
-    "flights": 14
+    "airport": "KSEA",
+    "flights": 18
+  },
+  {
+    "airport": "KDEN",
+    "flights": 17
   },
   {
     "airport": "VHHH",
-    "flights": 13
+    "flights": 16
   }
 ]
