@@ -1,102 +1,102 @@
 [
   {
     "airline": "unknown",
-    "flights": 991
+    "flights": 988
   },
   {
     "airline": "Southwest Airlines",
-    "flights": 443
+    "flights": 388
   },
   {
     "airline": "American Airlines",
-    "flights": 338
+    "flights": 293
   },
   {
     "airline": "United Airlines",
-    "flights": 306
+    "flights": 244
   },
   {
     "airline": "Delta Air Lines",
-    "flights": 274
-  },
-  {
-    "airline": "SkyWest",
-    "flights": 142
-  },
-  {
-    "airline": "IndiGo Airlines",
-    "flights": 139
-  },
-  {
-    "airline": "Alaska Airlines",
-    "flights": 106
+    "flights": 221
   },
   {
     "airline": "Ryanair",
-    "flights": 95
+    "flights": 220
   },
   {
-    "airline": "JetBlue Airways",
-    "flights": 78
+    "airline": "IndiGo Airlines",
+    "flights": 125
   },
   {
-    "airline": "Frontier Airlines",
-    "flights": 78
-  },
-  {
-    "airline": "Emirates",
-    "flights": 72
+    "airline": "Alaska Airlines",
+    "flights": 113
   },
   {
     "airline": "Turkish Airlines",
-    "flights": 67
+    "flights": 108
   },
   {
-    "airline": "Qatar Airways",
-    "flights": 66
-  },
-  {
-    "airline": "Envoy Air",
-    "flights": 65
-  },
-  {
-    "airline": "Etihad Airways",
-    "flights": 58
-  },
-  {
-    "airline": "Virgin Australia",
-    "flights": 57
+    "airline": "SkyWest",
+    "flights": 96
   },
   {
     "airline": "Wizz Air",
-    "flights": 55
+    "flights": 80
+  },
+  {
+    "airline": "JetBlue Airways",
+    "flights": 77
+  },
+  {
+    "airline": "Emirates",
+    "flights": 73
+  },
+  {
+    "airline": "Frontier Airlines",
+    "flights": 69
+  },
+  {
+    "airline": "Lufthansa",
+    "flights": 66
+  },
+  {
+    "airline": "Air France",
+    "flights": 66
   },
   {
     "airline": "All Nippon Airways",
+    "flights": 63
+  },
+  {
+    "airline": "Qatar Airways",
+    "flights": 61
+  },
+  {
+    "airline": "Air India Limited",
     "flights": 54
   },
   {
     "airline": "Japan Airlines Domestic",
+    "flights": 54
+  },
+  {
+    "airline": "Cathay Pacific",
+    "flights": 53
+  },
+  {
+    "airline": "Virgin Australia",
     "flights": 52
   },
   {
     "airline": "Air Canada",
-    "flights": 52
-  },
-  {
-    "airline": "Cathay Pacific",
     "flights": 51
   },
   {
-    "airline": "Air France",
+    "airline": "Korean Air",
     "flights": 51
   },
   {
-    "airline": "Air India Limited",
-    "flights": 50
-  },
-  {
-    "airline": "WestJet",
+    "airline": "China Southern Airlines",
     "flights": 50
   }
 ]
