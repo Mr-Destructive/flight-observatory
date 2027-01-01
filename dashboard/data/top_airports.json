@@ -1,42 +1,42 @@
 [
   {
     "airport": "unknown",
-    "flights": 4615
-  },
-  {
-    "airport": "KSFO",
-    "flights": 29
-  },
-  {
-    "airport": "KSEA",
-    "flights": 24
-  },
-  {
-    "airport": "KPHX",
-    "flights": 22
-  },
-  {
-    "airport": "VABB",
-    "flights": 20
-  },
-  {
-    "airport": "KSAN",
-    "flights": 19
+    "flights": 3605
   },
   {
     "airport": "EHAM",
-    "flights": 19
+    "flights": 26
   },
   {
-    "airport": "CYYZ",
-    "flights": 19
-  },
-  {
-    "airport": "YPPH",
-    "flights": 18
+    "airport": "RJTT",
+    "flights": 25
   },
   {
     "airport": "LSZH",
-    "flights": 18
+    "flights": 22
+  },
+  {
+    "airport": "KSFO",
+    "flights": 21
+  },
+  {
+    "airport": "LEBL",
+    "flights": 20
+  },
+  {
+    "airport": "LIMC",
+    "flights": 19
+  },
+  {
+    "airport": "YSSY",
+    "flights": 16
+  },
+  {
+    "airport": "VABB",
+    "flights": 16
+  },
+  {
+    "airport": "UUEE",
+    "flights": 16
   }
 ]
