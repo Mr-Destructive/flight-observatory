@@ -1,70 +1,70 @@
 [
   {
     "altitude_band_m": -1000,
-    "flights": 33
+    "flights": 44
   },
   {
     "altitude_band_m": 0,
-    "flights": 435
+    "flights": 383
   },
   {
     "altitude_band_m": 1000,
-    "flights": 277
+    "flights": 287
   },
   {
     "altitude_band_m": 2000,
-    "flights": 199
+    "flights": 201
   },
   {
     "altitude_band_m": 3000,
-    "flights": 195
+    "flights": 205
   },
   {
     "altitude_band_m": 4000,
-    "flights": 171
+    "flights": 172
   },
   {
     "altitude_band_m": 5000,
-    "flights": 162
+    "flights": 156
   },
   {
     "altitude_band_m": 6000,
-    "flights": 158
+    "flights": 156
   },
   {
     "altitude_band_m": 7000,
-    "flights": 192
+    "flights": 204
   },
   {
     "altitude_band_m": 8000,
-    "flights": 174
+    "flights": 226
   },
   {
     "altitude_band_m": 9000,
-    "flights": 372
+    "flights": 442
   },
   {
     "altitude_band_m": 10000,
-    "flights": 1042
+    "flights": 1225
   },
   {
     "altitude_band_m": 11000,
-    "flights": 748
+    "flights": 718
   },
   {
     "altitude_band_m": 12000,
-    "flights": 187
+    "flights": 173
   },
   {
     "altitude_band_m": 13000,
-    "flights": 16
+    "flights": 31
   },
   {
     "altitude_band_m": 14000,
     "flights": 2
   },
   {
-    "altitude_band_m": 17000,
+    "altitude_band_m": 19000,
     "flights": 1
   },
   {
@@ -76,7 +76,15 @@
     "flights": 1
   },
   {
-    "altitude_band_m": 31000,
+    "altitude_band_m": 26000,
+    "flights": 1
+  },
+  {
+    "altitude_band_m": 27000,
+    "flights": 1
+  },
+  {
+    "altitude_band_m": 34000,
     "flights": 1
   }
 ]
